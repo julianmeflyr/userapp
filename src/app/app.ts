@@ -1,12 +1,17 @@
-import { Component, signal } from '@angular/core';
+import { Api } from './service/api';
+import { HttpClient } from '@angular/common/http';
+import { UserListComponent } from './user-list-component/user-list-component';
+import { Component, Input, OnInit, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { interfaceuser } from './interfaceuser';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [UserListComponent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
-export class App {
-  protected readonly title = signal('users-app');
+export class App{
+
+
 }

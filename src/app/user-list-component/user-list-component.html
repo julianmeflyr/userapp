@@ -1,0 +1,25 @@
+<div>
+  <h2>DATOS DE LA API</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>id</th>
+          <th>firstName</th>
+          <th>lastName</th>
+          <th>Edad</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (item of userlist; track $index) {
+
+          {{item.id}}
+          {{item.firstName}}
+         {{item.lastname}}
+         {{item.edad}}
+
+      }
+      </tbody>
+    </table>
+</div>
+
+
